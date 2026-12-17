@@ -16,7 +16,7 @@ This repository is a collection of independent, end-to-end AI engineering projec
 
 The portfolio connects my professional interests in document intelligence, forecasting and data pipelines with my graduate studies in artificial intelligence. Projects use public or synthetic data and original implementations; they do not contain employer code, confidential data, or academic submissions.
 
-**Current status:** portfolio initialized; project development is planned. Technology badges indicate the intended stack, not completed implementations.
+**Current status:** 15 detailed project plans across 10 domains; implementations are planned. Technology badges indicate the intended stack, not completed implementations.
 
 ## Explore by domain
 
@@ -37,13 +37,13 @@ The portfolio connects my professional interests in document intelligence, forec
 
 | Priority | Project | Focus | Status |
 | --- | --- | --- | --- |
-| 1 | Intelligent Document AI | OCR, extraction, classification and evaluation | Planned |
-| 2 | ATM Cash Demand Forecasting | Time series, temporal validation and inventory decisions | Planned |
-| 3 | Retrieval-Augmented Generation Assistant | Retrieval, grounded answers and evaluation | Planned |
-| 4 | Financial Fraud Detection | Imbalanced classification and explainability | Planned |
-| 5 | Model Serving & Monitoring | API, testing, CI/CD and drift monitoring | Planned |
+| 1 | [Intelligent Document AI](04-computer-vision/intelligent-document-ai/) | OCR, extraction, classification and evaluation | Planned |
+| 2 | [ATM Cash Demand Forecasting](06-time-series-forecasting/atm-cash-demand-forecasting/) | Time series, temporal validation and inventory decisions | Planned |
+| 3 | [Retrieval-Augmented Generation Assistant](05-generative-ai/document-rag-assistant/) | Retrieval, grounded answers and evaluation | Planned |
+| 4 | [Financial Fraud Detection](01-machine-learning/financial-fraud-detection/) | Imbalanced classification and explainability | Planned |
+| 5 | [Model Serving & Monitoring](08-mlops/model-serving-drift-monitoring/) | API, testing, CI/CD and drift monitoring | Planned |
 
-See the [full roadmap](ROADMAP.md) for the remaining projects and milestones.
+See the [full roadmap](ROADMAP.md) for all 15 project design briefs, relative weekly milestones, dependencies and estimated workload. The [planning guide](docs/PROJECT_PLANNING.md) sets shared technology and delivery conventions.
 
 ## Engineering approach
 

@@ -2,10 +2,12 @@
 
 Model serving, experiment tracking, automated tests, deployment, monitoring, and reproducibility.
 
-## Planned projects
+## Project plans
 
-- [ ] Model serving and drift monitoring workflow
+| Project | Level | MVP estimate | Status |
+| --- | --- | --- | --- |
+| [Model Serving & Drift Monitoring](model-serving-drift-monitoring/) | Advanced | 3 weeks | Planned |
 
-No implementation or measured results are published in this domain yet. Project entries will be linked when their implementations are available.
+Each project directory contains its design brief, dataset strategy, architecture, model baseline, metrics, milestones, deliverables and completion criteria. No implementation or measured results are published yet.
 
-See the [project roadmap](../ROADMAP.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
+See the [portfolio roadmap](../ROADMAP.md), [planning guide](../docs/PROJECT_PLANNING.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).

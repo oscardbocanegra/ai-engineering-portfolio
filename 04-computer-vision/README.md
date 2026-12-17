@@ -2,11 +2,13 @@
 
 OCR, document image understanding, image classification, and detection.
 
-## Planned projects
+## Project plans
 
-- [ ] Intelligent document classification and extraction
-- [ ] Visual quality inspection
+| Project | Level | MVP estimate | Status |
+| --- | --- | --- | --- |
+| [Intelligent Document AI](intelligent-document-ai/) | Advanced | 4 weeks | Planned |
+| [Visual Quality Inspection](visual-quality-inspection/) | Intermediate-advanced | 3 weeks | Planned |
 
-No implementation or measured results are published in this domain yet. Project entries will be linked when their implementations are available.
+Each project directory contains its design brief, dataset strategy, architecture, model baseline, metrics, milestones, deliverables and completion criteria. No implementation or measured results are published yet.
 
-See the [project roadmap](../ROADMAP.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
+See the [portfolio roadmap](../ROADMAP.md), [planning guide](../docs/PROJECT_PLANNING.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).

@@ -2,10 +2,12 @@
 
 Text classification, semantic representation, transformers, and error analysis.
 
-## Planned projects
+## Project plans
 
-- [ ] Hate speech classification with transformer baselines
+| Project | Level | MVP estimate | Status |
+| --- | --- | --- | --- |
+| [Hate Speech Classification](hate-speech-classification/) | Intermediate-advanced | 3 weeks | Planned |
 
-No implementation or measured results are published in this domain yet. Project entries will be linked when their implementations are available.
+Each project directory contains its design brief, dataset strategy, architecture, model baseline, metrics, milestones, deliverables and completion criteria. No implementation or measured results are published yet.
 
-See the [project roadmap](../ROADMAP.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
+See the [portfolio roadmap](../ROADMAP.md), [planning guide](../docs/PROJECT_PLANNING.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).

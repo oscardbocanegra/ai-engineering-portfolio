@@ -2,10 +2,12 @@
 
 Paper reproduction, methodological comparisons, ablation studies, and reproducible experiments.
 
-## Planned projects
+## Project plans
 
-- [ ] Reproduction of an open research baseline
+| Project | Level | MVP estimate | Status |
+| --- | --- | --- | --- |
+| [Open Research Baseline Reproduction: Fashion-MNIST](fashion-mnist-baseline-reproduction/) | Advanced | 3 weeks | Planned |
 
-No implementation or measured results are published in this domain yet. Project entries will be linked when their implementations are available.
+Each project directory contains its design brief, dataset strategy, architecture, model baseline, metrics, milestones, deliverables and completion criteria. No implementation or measured results are published yet.
 
-See the [project roadmap](../ROADMAP.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
+See the [portfolio roadmap](../ROADMAP.md), [planning guide](../docs/PROJECT_PLANNING.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).

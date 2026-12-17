@@ -2,11 +2,13 @@
 
 Retrieval-augmented generation, LLM evaluation, structured outputs, and AI agents.
 
-## Planned projects
+## Project plans
 
-- [ ] Document RAG assistant
-- [ ] Tool-using AI agent with evaluation and safeguards
+| Project | Level | MVP estimate | Status |
+| --- | --- | --- | --- |
+| [Document RAG Assistant](document-rag-assistant/) | Advanced | 4 weeks | Planned |
+| [Tool-Using AI Agent](tool-using-ai-agent/) | Advanced | 4 weeks | Planned |
 
-No implementation or measured results are published in this domain yet. Project entries will be linked when their implementations are available.
+Each project directory contains its design brief, dataset strategy, architecture, model baseline, metrics, milestones, deliverables and completion criteria. No implementation or measured results are published yet.
 
-See the [project roadmap](../ROADMAP.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
+See the [portfolio roadmap](../ROADMAP.md), [planning guide](../docs/PROJECT_PLANNING.md), [template](../templates/project/README.md), and [engineering standards](../docs/ENGINEERING_STANDARDS.md).
