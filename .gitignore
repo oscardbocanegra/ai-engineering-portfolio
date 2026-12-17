@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Local data and generated artifacts
+**/data/raw/
+**/data/interim/
+**/data/processed/
+**/data/private/
+**/artifacts/
+**/checkpoints/
+**/mlruns/
+**/mlartifacts/
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.parquet
+*.csv
+*.sqlite*
+!**/tests/fixtures/*.csv
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
